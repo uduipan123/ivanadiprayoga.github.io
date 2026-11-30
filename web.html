@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <style>
+            *{
+                margin: 0;
+                padding: 0;
+                font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+                box-sizing: border-box;
+            }
+            .header{
+                display: flex;
+                flex-direction: row;
+                flex-wrap:wrap;
+                justify-content: space-between;
+                align-items: center;
+                box-shadow:10px;
+                gap:24px;
+                padding:0 48px 0 48px;
+                
+            }
+            .logo-container{
+                display:flex;
+                flex-wrap:wrap;
+                align-items: center;
+                min-width: 0px;
+                padding:0px;
+                max-width: 100%;
+                min-width: 32%;
+            }
+            .logo{
+                border-radius:  100px;
+                height: 100%;
+            }
+            .logo img{
+                border-radius: 100px;
+                max-height: 128px;
+            }
+            .typography{
+            
+            font-size: 24px;
+            font-weight: bolder;
+            }
+            
+            .top-navigation-container{
+            display: flex;
+            flex-wrap:wrap;
+            flex-direction: row;
+            background-color: aquamarine;
+            min-height: 48px;
+            border-radius: 100px;
+            justify-content: space-evenly;
+            font-weight: bold;
+            padding:0 20px 0 20px;
+            
+        
+            }
+            .top-navigation-container ul{
+                display:flex;
+                flex-direction: row;
+                list-style: none;
+                font-size: 48px; 
+                align-items: center;;  
+                        
+            }
+
+            .top-navigation-container ul li{
+                flex:1;
+                text-align: center;
+                padding:8px;
+                font-size: 24px;
+
+                
+            }
+            .banner-container{
+                color:white;
+                min-height: 80px;
+                width: 98%;
+                font-size:14px;
+                margin:0 1% 0 1%;
+
+                display: flex;
+                align-items: left;
+                flex-direction: column;
+                padding: 30px 45px;
+                background-image: 
+                linear-gradient(
+                    90deg,
+                    rgba(8, 35, 65, 0.98) 0%,
+                    rgba(8, 35, 65, 0.90) 35%,
+                    rgba(8, 35, 65, 0.45) 65%,
+                    rgba(8, 35, 65, 0.05) 100%
+                ), url("asset/warehouse-banner.png");
+                background-size: cover;
+                background-position: center;
+                background-repeat: no-repeat;
+                border-radius: 12px;
+                overflow: hidden;
+                
+            }
+            .utama{
+                display:flex;
+                flex-wrap:wrap;
+                max-width: 100%;
+                flex-direction: row;
+                max-height: 0 0 70%;
+            }
+            .navigasi-samping{
+                display: flex;
+                flex-wrap:wrap;
+                font-size:36px;
+                padding:24px;
+                min-height: 100%;
+                max-width: 18%;
+            }
+            .navigasi-samping ul{
+                list-style: none;
+                font-weight: bolder;
+                color:white;
+                background-color: grey;
+                border-radius: 12px;
+                padding:20px;
+                min-height: 100%;
+
+            }
+            .container-isian{
+            display: flex;
+            flex:1 0 82%;
+            margin:20px 0 0 20px;
+            flex-wrap:wrap;
+            background-color: white;
+            box-shadow: 0 4px 12px rgba(0, 0, 0,0.12);
+            border-radius: 12px;
+            flex-direction: row;   
+            min-height: 640px; 
+            }
+            .overview{
+                display:flex;
+                background-color:whitesmoke;
+                min-width: 100%;
+            
+            }
+            .overview-text{
+                display:flex;
+                min-height: 100%;
+                padding:24px 0 0 48px;
+                font-size:24px;
+                flex-direction: column;
+                flex-wrap: wrap;
+            }
+            .container-overview-content{
+                display:flex;
+                justify-content: space-between;
+                flex:1;
+                min-height: 100%;
+                background-color: whitesmoke;
+                flex-wrap: wrap;
+            }
+            .overview-content{
+                display:flex;
+                align-items: center;
+                justify-content: center;
+                min-width:20%;
+                box-shadow:0 4px 12px rgba(0, 0, 0,0.12);
+                background-color: white;
+                border-radius:12px;
+            }
+            .operational-areas-container{
+                display:flex;
+                flex-direction: row;
+                background-color: aquamarine;
+                flex-wrap: wrap;
+            }
+            .operational-areas-container h1{
+                width: 100%; 
+                padding:24px 0 0 24px;
+            }
+            .operational-areas-container h2{
+                width: 100%;
+                padding:0px 0 0 28px;
+            }
+            .container-jobdesk{
+                max-width: 100%;
+                display:flex;
+                justify-content: space-between;
+            }
+            .container-jobdesk div img{
+                max-height:100px;
+                align-items: center;
+                display:flex;
+                justify-content: center;
+            }
+
+            
+        </style>
+    </head>
+    <body>
+        <header class="header">
+
+            <div class="logo-container">
+                <div class="logo">
+                    <img src="/asset/logo.png">
+                </div>
+                <div class="typography">
+                    <h3>IVAN ADI PRAYOGA</h3>
+                    <h4>warehouse operator</h4>
+                </div>
+            </div>
+            <nav class="top-navigation-container">
+                <ul>
+                    <li>CV</li>
+                    <li>WAREHOUSE</li>
+                    <li>EXCEL</li>
+                </ul>
+            </nav>
+            
+        </header>
+        
+        <main>
+            <section class="banner-container">
+                <h1>WAREHOUSE OPERATION</h1>
+                <h2>Warehouse operator berpengalaman lebih dari 3 tahun, menguasai proses Receiving, Stock Keeping, Picking, dan material handling. Memahami alur operasional gudang serta mampu mengolah dan menganalisis data untuk mendukung efisiensi warehouse operations.</h2>
+            </section>
+            <div class="utama">
+                <nav class="navigasi-samping">
+                    <ul>
+                        <li>overview</li>
+                        <li>receiving</li>
+                        <li>stock keeper</li>
+                        <li>picker</li>
+                    </ul>
+                </nav>
+                <div class="container-isian">
+                    <div class="overview">
+                        <div class="overview-text">
+                            <h3>Warehouse Operation Overview</h3>
+                            <p>gambaran umum pengalaman dan tanggung jawab operasional di area warehouse</p>
+                        </div>
+                        <div class="container-overview-content">
+                       
+                            <div class="overview-content">Position</div>
+                            <div class="overview-content">Department</div>
+                            <div class="overview-content">Experience</div>
+                            <div class="overview-content">Focus</div>
+                        </div>
+
+                    </div>
+                    <div class="operational-areas-container">
+                        <div class="operational-areas-text">
+                        <h1>Operational Areas</h1>
+                        <h2>Job desk yang pernah dipegang</h2>
+                        </div>
+                        <div class="container-jobdesk">
+                            <div><img src="/asset/logo.png"><h2>receiving</h2><h3>penerimaan dan pemeriksaan barang masuk</h3></div>
+                            <div><img src="/asset/logo.png"><h2>receiving</h2><h3>penerimaan dan pemeriksaan barang masuk</h3></div>
+                            <div><img src="/asset/logo.png"><h2>receiving</h2><h3>penerimaan dan pemeriksaan barang masuk</h3></div>
+                            <div><img src="/asset/logo.png"><h2>receiving</h2><h3>penerimaan dan pemeriksaan barang masuk</h3></div>
+                            <div><img src="/asset/logo.png"><h2>receiving</h2><h3>penerimaan dan pemeriksaan barang masuk</h3></div>
+                        </div>
+                    </div>
+                
+                </div>
+            </div>
+        </main>
+
+    </body>
+</html>
